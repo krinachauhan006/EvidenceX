@@ -166,6 +166,41 @@ flowchart TB
     AN --> OUT["Reports · Knowledge Graph · Audit"]
 ```
 
+```mermaid
+flowchart TB
+    U["Investigator"] --> FE["Frontend<br/>Next.js 14 · TypeScript"]
+    FE -->|"REST API"| BE["Backend<br/>FastAPI · Python"]
+    BE --> AUTH["Authentication & Access Control"]
+    BE --> EV["Evidence Intake & Processing"]
+    BE --> AN["Claims · Events · Analysis"]
+    BE --> AI["Optional Gemini Integration"]
+    EV --> ST["Evidence Storage<br/>Local / S3-compatible"]
+    BE --> DB["Database<br/>SQLite / PostgreSQL"]
+    AN --> OUT["Reports · Knowledge Graph · Audit"]
+
+    classDef user fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:2px
+    classDef frontend fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
+    classDef backend fill:#CCFBF1,stroke:#0D9488,color:#134E4A,stroke-width:2px
+    classDef auth fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
+    classDef evidence fill:#CCFBF1,stroke:#0D9488,color:#134E4A,stroke-width:2px
+    classDef analysis fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px
+    classDef ai fill:#FCE7F3,stroke:#DB2777,color:#831843,stroke-width:2px
+    classDef storage fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px
+    classDef database fill:#FFEDD5,stroke:#EA580C,color:#7C2D12,stroke-width:2px
+    classDef output fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:2px
+
+    class U user
+    class FE frontend
+    class BE backend
+    class AUTH auth
+    class EV evidence
+    class AN analysis
+    class AI ai
+    class ST storage
+    class DB database
+    class OUT output
+```
+
 ### Technology Stack
 
 | Layer | Technologies |
