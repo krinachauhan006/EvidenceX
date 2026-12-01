@@ -1,11 +1,5 @@
 # 🔎 EvidenceX — Multimodal Evidence Intelligence & Investigation Platform
 
-<p align="center">
-  <a href="https://evidencex-frontend.vercel.app/">
-    <strong>🚀 Live Demo</strong>
-  </a>
-</p>
-
 > From scattered evidence to connected investigations.
 
 **EvidenceX is a multimodal evidence intelligence and investigation workspace that transforms documents, images, audio, video, emails, and spreadsheets into traceable claims, connected events, timelines, and potential inconsistencies — all within one investigation.**
@@ -14,7 +8,11 @@ Instead of examining evidence files individually, investigators can bring differ
 
 > **Built for Hackathon 2026, using the Kiro AI IDE.**
 
----
+<p>
+  <a href="https://evidencex-frontend.vercel.app/">
+    <strong>🚀 Live Demo</strong>
+  </a>
+</p>
 
 ## The Problem
 
