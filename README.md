@@ -164,19 +164,6 @@ flowchart TB
     EV --> ST["Evidence Storage<br/>Local / S3-compatible"]
     BE --> DB["Database<br/>SQLite / PostgreSQL"]
     AN --> OUT["Reports · Knowledge Graph · Audit"]
-```
-
-```mermaid
-flowchart TB
-    U["Investigator"] --> FE["Frontend<br/>Next.js 14 · TypeScript"]
-    FE -->|"REST API"| BE["Backend<br/>FastAPI · Python"]
-    BE --> AUTH["Authentication & Access Control"]
-    BE --> EV["Evidence Intake & Processing"]
-    BE --> AN["Claims · Events · Analysis"]
-    BE --> AI["Optional Gemini Integration"]
-    EV --> ST["Evidence Storage<br/>Local / S3-compatible"]
-    BE --> DB["Database<br/>SQLite / PostgreSQL"]
-    AN --> OUT["Reports · Knowledge Graph · Audit"]
 
     classDef user fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:2px
     classDef frontend fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
